@@ -6,7 +6,7 @@ Aplicação web que lista os asteroides que passaram perto da Terra nos últimos
 
 Desenvolvida como desafio técnico do processo seletivo de Front-End da **Olos Tecnologia**.
 
-🔭 **Acesse:** _link da publicação (em breve)_
+🔭 **Acesse:** https://wanderer-peach.vercel.app
 
 ---
 
