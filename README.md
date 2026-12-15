@@ -142,7 +142,7 @@ Este projeto foi feito com **desenvolvimento assistido por IA**.
 1. **Protótipo com o Lovable:** descrevi a aplicação que imaginava (funcionalidades, acesso aos dados da NASA e layout) e o Lovable gerou o código inicial.
 2. **Migração com o Claude:** com o apoio do Claude, o código foi migrado para um projeto Vite limpo, sem o template de servidor e sem os componentes não usados. Também foi reorganizado para ficar mais legível, documentado com comentários em português, coberto por testes e publicado na Vercel.
 
-As decisões do projeto foram minhas: o conceito e o nome, as funcionalidades extras, a direção visual e as escolhas técnicas (TypeScript, sem back-end, filtro local, datas em UTC). Ao longo do processo, estudei cada parte do código para entender como tudo funciona.
+As decisões do projeto foram minhas: o conceito e o nome, as funcionalidades extras, a direção visual e as escolhas técnicas (TypeScript, sem back-end, filtro local, datas em UTC). Ao longo do processo, venho estudando cada parte do código para entender como tudo funciona.
 
 ---
 
